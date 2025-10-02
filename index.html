@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Study Planner</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📘SMART STUDY PLANNER</h1>
+    </header>
+
+    <main>
+      <div class="input-group">
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" placeholder="Enter subject">
+      </div>
+      <div class="input-group">
+        <label for="topic">Topic:</label>
+        <input type="text" id="topic" placeholder="Enter topic">
+      </div>
+
+      <div class="date-time-container">
+        <div class="date-time">
+          <label>Start Date</label>
+          <input type="date" id="start-date">
+          <label> Hours</label>
+          <select id="start-hour"></select>
+          <label>Minutes</label>
+          <select id="start-minute"></select>
+        </div>
+
+        <div class="date-time">
+          
+          <label>End Date</label>
+          <input type="date" id="end-date">
+          <label>Hours</label>
+          <select id="end-hour"></select>
+          <label>Minutes</label>
+          <select id="end-minute"></select>
+        </div>
+      </div>
+
+      <button id="add-task">Add Task</button>
+      <div id="task-list"></div>
+    </main>
+  </div>
+
+  <script src="Script.js"></script>
+</body>
+</html>
